@@ -1,0 +1,15 @@
+{
+  "name": "prow-api",
+  "private": true,
+  "description": "Connect apps and agents to the public Prow REST API and hosted MCP endpoint",
+  "homepage": "https://prowdex.com/docs/api/quick-start",
+  "exports": "./client.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node prow.mjs demo",
+    "spec": "node prow.mjs spec"
+  }
+}

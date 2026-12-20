@@ -1,0 +1,18 @@
+{
+  "venue": "hyperliquid",
+  "market": "ETH",
+  "kind": "perp",
+  "draft": {
+    "type": "dca",
+    "direction": "long",
+    "investment": 250,
+    "leverage": 1,
+    "baseOrder": 30,
+    "safetyOrder": 30,
+    "safetyCount": 3,
+    "deviationPct": 2,
+    "tpPct": 3,
+    "slPct": 12,
+    "start": { "kind": "qfl", "tfMin": 60, "lookback": 48, "crackPct": 3, "bouncePct": 2 }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "hedge",
+  "draft": {
+    "coin": "SOL",
+    "size": 1,
+    "spot": { "source": "hl_spot", "token": "USOL" },
+    "leverage": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "venue": "hyperliquid",
+  "market": "@107",
+  "kind": "spot",
+  "draft": {
+    "type": "dca",
+    "direction": "long",
+    "investment": 300,
+    "leverage": 1,
+    "baseOrder": 40,
+    "safetyOrder": 40,
+    "safetyCount": 3,
+    "deviationPct": 2,
+    "tpPct": 2,
+    "slPct": 12,
+    "start": { "kind": "manual" }
+  }
+}

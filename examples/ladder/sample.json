@@ -1,0 +1,16 @@
+{
+  "venue": "hyperliquid",
+  "market": "BTC",
+  "kind": "perp",
+  "draft": {
+    "type": "grid",
+    "direction": "long",
+    "investment": 600,
+    "leverage": 1,
+    "lower": 90000,
+    "upper": 110000,
+    "count": 8,
+    "slLow": 85000,
+    "combo": { "firstShare": 0.5, "trailStop": true, "breakeven": true }
+  }
+}

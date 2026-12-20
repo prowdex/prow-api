@@ -1,0 +1,11 @@
+{
+  "type": "arbitrage",
+  "draft": {
+    "strategies": ["funding"],
+    "coins": ["BTC", "ETH"],
+    "capitalUsd": 1000,
+    "pairUsd": 250,
+    "leverage": 1,
+    "maxPairs": 1
+  }
+}

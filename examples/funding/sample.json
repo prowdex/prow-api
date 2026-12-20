@@ -1,0 +1,8 @@
+{
+  "type": "funding",
+  "draft": {
+    "mode": "steady",
+    "capitalUsd": 500,
+    "coins": ["BTC", "ETH", "SOL"]
+  }
+}

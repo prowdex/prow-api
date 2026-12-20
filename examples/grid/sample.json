@@ -1,0 +1,17 @@
+{
+  "venue": "hyperliquid",
+  "market": "SOL",
+  "kind": "perp",
+  "draft": {
+    "type": "grid",
+    "direction": "neutral",
+    "investment": 350,
+    "leverage": 1,
+    "lower": 90,
+    "upper": 110,
+    "count": 10,
+    "spacing": "geometric",
+    "slLow": 85,
+    "slHigh": 115
+  }
+}

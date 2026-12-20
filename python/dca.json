@@ -1,0 +1,17 @@
+{
+  "venue": "aster",
+  "kind": "perp",
+  "market": "BTC",
+  "draft": {
+    "type": "dca",
+    "direction": "long",
+    "investment": 100,
+    "leverage": 2,
+    "baseOrder": 20,
+    "safetyOrder": 20,
+    "safetyCount": 4,
+    "deviationPct": 1.5,
+    "tpPct": 2,
+    "slPct": 12
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "venue": "hyperliquid",
+  "market": "@107",
+  "kind": "spot",
+  "draft": {
+    "type": "grid",
+    "direction": "long",
+    "investment": 400,
+    "leverage": 1,
+    "lower": 20,
+    "upper": 30,
+    "count": 10,
+    "spacing": "geometric",
+    "slLow": 18
+  }
+}

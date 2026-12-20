@@ -1,0 +1,19 @@
+{
+  "venue": "aster",
+  "market": "ETH",
+  "kind": "perp",
+  "draft": {
+    "type": "dca",
+    "direction": "long",
+    "investment": 400,
+    "leverage": 1,
+    "baseOrderType": "limit",
+    "baseOrder": 50,
+    "safetyOrder": 50,
+    "safetyCount": 3,
+    "deviationPct": 2,
+    "tpPct": 1.5,
+    "slPct": 15,
+    "start": { "kind": "manual" }
+  }
+}
