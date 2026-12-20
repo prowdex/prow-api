@@ -7,7 +7,7 @@
   &nbsp;&nbsp;&nbsp; <a href="mcp/">Connect MCP</a>
 </p>
 
-Use **Prow** to compare perpetual markets, search prediction markets and prepare trading bots from your own app or AI assistant. These clients call the public API. Prow runs the bots. You review and start them in Prow.
+Use the **Prow API** to compare perpetual funding, find spot pairs, search prediction markets and monitor your bots. Build a dashboard in Node.js or Python, or connect an AI assistant to our hosted MCP server. You review and start each bot in Prow.
 
 ## Try it without a key
 
@@ -67,6 +67,8 @@ console.log({
 ```
 
 ### Compare markets from the terminal
+
+[![Venues on Prow — Hyperliquid, Aster, Lighter, Phoenix, GMTrade, GRVT, Polymarket and predict.fun](assets/venues.png)](https://prowdex.com/venues)
 
 ```bash
 node prow.mjs market aster ETH
